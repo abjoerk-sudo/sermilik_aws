@@ -10,32 +10,38 @@ permissions:
   contents: write
   pages: write
   id-token: write
+  actions: read
 
 concurrency:
   group: weather-pages
   cancel-in-progress: false
 
+
 jobs:
 
-  update:
+  build:
 
     runs-on: ubuntu-latest
 
     steps:
 
       - name: Check out repository
-        uses: actions/checkout@v5
+        uses: actions/checkout@v6
+
 
       - name: Set up Python
         uses: actions/setup-python@v6
         with:
           python-version: "3.12"
 
+
       - name: Install dependencies
         run: pip install -r requirements.txt
 
+
       - name: Fetch latest weather data
         run: python fetch_weather.py
+
 
       - name: Commit updated weather.json
         run: |
@@ -45,9 +51,12 @@ jobs:
           git diff --cached --quiet || git commit -m "Update weather data"
           git push
 
+
       - name: Prepare site
         run: |
+          rm -rf site
           mkdir -p site
+
           cp index.html site/index.html
           cp weather.json site/weather.json
 
@@ -55,13 +64,35 @@ jobs:
             cp -r assets site/assets
           fi
 
+
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
 
-      - name: Upload Pages artifact
-        uses: actions/upload-pages-artifact@v3
+
+      - name: Upload GitHub Pages artifact
+        uses: actions/upload-pages-artifact@v4
         with:
-          path: site
+          name: github-pages
+          path: ./site
+          retention-days: 1
+
+
+  deploy:
+
+    needs: build
+
+    runs-on: ubuntu-latest
+
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+
+      - name: Wait for artifact indexing
+        run: sleep 20
+
 
       - name: Deploy GitHub Pages
+        id: deployment
         uses: actions/deploy-pages@v4
