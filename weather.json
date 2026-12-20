@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T14:40:23.636629+00:00",
+  "generated_at": "2026-12-20T18:54:08.532348+00:00",
   "stations": {
     "SER_B": {
       "id": "SER_B",
@@ -14,47 +14,47 @@
       },
       "freshness_hours": 5,
       "latest": {
-        "time": "2026-12-20T13:00:00+00:00"
+        "time": "2026-12-20T17:00:00+00:00"
       },
       "latest_measurements": {
         "temperature": {
           "label": "Air temperature",
           "unit": "°C",
           "digits": 1,
-          "value": -6.083,
-          "time": "2026-12-20T13:00:00+00:00",
+          "value": -5.167,
+          "time": "2026-12-20T17:00:00+00:00",
           "resolution": "hourly"
         },
         "wind_speed": {
           "label": "Wind speed",
           "unit": "m/s",
           "digits": 1,
-          "value": 6.849,
-          "time": "2026-12-20T13:00:00+00:00",
+          "value": 6.349,
+          "time": "2026-12-20T17:00:00+00:00",
           "resolution": "hourly"
         },
         "wind_direction": {
           "label": "Wind direction",
           "unit": "°",
           "digits": 0,
-          "value": 98.9998,
-          "time": "2026-12-20T13:00:00+00:00",
+          "value": 90.6001,
+          "time": "2026-12-20T17:00:00+00:00",
           "resolution": "hourly"
         },
         "humidity": {
           "label": "Relative humidity",
           "unit": "%",
           "digits": 0,
-          "value": 67.816,
-          "time": "2026-12-20T13:00:00+00:00",
+          "value": 68.339,
+          "time": "2026-12-20T17:00:00+00:00",
           "resolution": "hourly"
         },
         "pressure": {
           "label": "Air pressure",
           "unit": "hPa",
           "digits": 0,
-          "value": 1000.0,
-          "time": "2026-12-20T13:00:00+00:00",
+          "value": 999.0,
+          "time": "2026-12-20T17:00:00+00:00",
           "resolution": "hourly"
         },
         "precipitation": {
@@ -62,7 +62,7 @@
           "unit": "mm",
           "digits": 1,
           "value": 0.0,
-          "time": "2026-12-20T13:00:00+00:00",
+          "time": "2026-12-20T17:00:00+00:00",
           "resolution": "hourly"
         },
         "boom_height": {
@@ -77,16 +77,16 @@
           "label": "Downward radiation",
           "unit": "W/m²",
           "digits": 0,
-          "value": 6.1489,
-          "time": "2026-12-20T13:00:00+00:00",
+          "value": 0.0,
+          "time": "2026-12-20T17:00:00+00:00",
           "resolution": "hourly"
         },
         "upward_radiation": {
           "label": "Upward radiation",
           "unit": "W/m²",
           "digits": 0,
-          "value": 3.8661,
-          "time": "2026-12-20T13:00:00+00:00",
+          "value": 0.3178,
+          "time": "2026-12-20T17:00:00+00:00",
           "resolution": "hourly"
         },
         "albedo": {
@@ -99,62 +99,6 @@
         }
       },
       "history": [
-        {
-          "time": "2026-11-20T14:00:00+00:00",
-          "resolution": "hourly",
-          "temperature": -1.233,
-          "wind_speed": 5.43,
-          "wind_direction": 90.2997,
-          "humidity": 78.0004,
-          "pressure": 1000.0,
-          "precipitation": 0.0,
-          "boom_height": null,
-          "downward_radiation": 11.3592,
-          "upward_radiation": 6.2133,
-          "albedo": null
-        },
-        {
-          "time": "2026-11-20T15:00:00+00:00",
-          "resolution": "hourly",
-          "temperature": -1.533,
-          "wind_speed": 4.515,
-          "wind_direction": 75.4196,
-          "humidity": 83.83,
-          "pressure": 999.0,
-          "precipitation": 0.0,
-          "boom_height": null,
-          "downward_radiation": 5.534,
-          "upward_radiation": 3.8425,
-          "albedo": null
-        },
-        {
-          "time": "2026-11-20T16:00:00+00:00",
-          "resolution": "hourly",
-          "temperature": -1.917,
-          "wind_speed": 6.793,
-          "wind_direction": 104.3003,
-          "humidity": 88.3195,
-          "pressure": 998.0,
-          "precipitation": 0.0,
-          "boom_height": null,
-          "downward_radiation": 2.2686,
-          "upward_radiation": 2.131,
-          "albedo": null
-        },
-        {
-          "time": "2026-11-20T17:00:00+00:00",
-          "resolution": "hourly",
-          "temperature": -1.467,
-          "wind_speed": 5.958,
-          "wind_direction": 80.9,
-          "humidity": 88.3404,
-          "pressure": 997.0,
-          "precipitation": 0.0,
-          "boom_height": null,
-          "downward_radiation": 1.2518,
-          "upward_radiation": 1.2233,
-          "albedo": null
-        },
         {
           "time": "2026-11-20T18:00:00+00:00",
           "resolution": "hourly",
@@ -10182,6 +10126,62 @@
         {
           "time": "2026-12-20T14:00:00+00:00",
           "resolution": "hourly",
+          "temperature": -5.833,
+          "wind_speed": 6.524,
+          "wind_direction": 98.1999,
+          "humidity": 66.6882,
+          "pressure": 1000.0,
+          "precipitation": 0.0,
+          "boom_height": null,
+          "downward_radiation": 7.3786,
+          "upward_radiation": 4.5591,
+          "albedo": null
+        },
+        {
+          "time": "2026-12-20T15:00:00+00:00",
+          "resolution": "hourly",
+          "temperature": -5.933,
+          "wind_speed": 6.259,
+          "wind_direction": 85.4998,
+          "humidity": 70.0474,
+          "pressure": 1000.0,
+          "precipitation": 0.0,
+          "boom_height": null,
+          "downward_radiation": null,
+          "upward_radiation": null,
+          "albedo": null
+        },
+        {
+          "time": "2026-12-20T16:00:00+00:00",
+          "resolution": "hourly",
+          "temperature": -5.517,
+          "wind_speed": 5.869,
+          "wind_direction": 84.8002,
+          "humidity": 69.2262,
+          "pressure": 999.0,
+          "precipitation": 0.0,
+          "boom_height": null,
+          "downward_radiation": 0.2563,
+          "upward_radiation": 0.9227,
+          "albedo": null
+        },
+        {
+          "time": "2026-12-20T17:00:00+00:00",
+          "resolution": "hourly",
+          "temperature": -5.167,
+          "wind_speed": 6.349,
+          "wind_direction": 90.6001,
+          "humidity": 68.339,
+          "pressure": 999.0,
+          "precipitation": 0.0,
+          "boom_height": null,
+          "downward_radiation": 0.0,
+          "upward_radiation": 0.3178,
+          "albedo": null
+        },
+        {
+          "time": "2026-12-20T18:00:00+00:00",
+          "resolution": "hourly",
           "temperature": null,
           "wind_speed": null,
           "wind_direction": null,
@@ -10208,39 +10208,39 @@
       },
       "freshness_hours": 5,
       "latest": {
-        "time": "2026-12-20T14:00:00+00:00"
+        "time": "2026-12-20T18:00:00+00:00"
       },
       "latest_measurements": {
         "temperature": {
           "label": "Air temperature",
           "unit": "°C",
           "digits": 1,
-          "value": -8.72,
-          "time": "2026-12-20T13:00:00+00:00",
+          "value": -8.03,
+          "time": "2026-12-20T17:00:00+00:00",
           "resolution": "hourly"
         },
         "wind_speed": {
           "label": "Wind speed",
           "unit": "m/s",
           "digits": 1,
-          "value": 1.602,
-          "time": "2026-12-20T13:00:00+00:00",
+          "value": 2.212,
+          "time": "2026-12-20T17:00:00+00:00",
           "resolution": "hourly"
         },
         "wind_direction": {
           "label": "Wind direction",
           "unit": "°",
           "digits": 0,
-          "value": 7.9151,
-          "time": "2026-12-20T13:00:00+00:00",
+          "value": 50.1407,
+          "time": "2026-12-20T17:00:00+00:00",
           "resolution": "hourly"
         },
         "humidity": {
           "label": "Relative humidity",
           "unit": "%",
           "digits": 0,
-          "value": 81.1186,
-          "time": "2026-12-20T13:00:00+00:00",
+          "value": 85.4396,
+          "time": "2026-12-20T17:00:00+00:00",
           "resolution": "hourly"
         },
         "pressure": {
@@ -10248,7 +10248,7 @@
           "unit": "hPa",
           "digits": 0,
           "value": 938.0,
-          "time": "2026-12-20T13:00:00+00:00",
+          "time": "2026-12-20T17:00:00+00:00",
           "resolution": "hourly"
         },
         "precipitation": {
@@ -10256,7 +10256,7 @@
           "unit": "mm",
           "digits": 1,
           "value": 487.2,
-          "time": "2026-12-20T14:00:00+00:00",
+          "time": "2026-12-20T18:00:00+00:00",
           "resolution": "hourly"
         },
         "boom_height": {
@@ -10271,16 +10271,16 @@
           "label": "Downward radiation",
           "unit": "W/m²",
           "digits": 0,
-          "value": 6.9284,
-          "time": "2026-12-20T13:00:00+00:00",
+          "value": 0.0,
+          "time": "2026-12-20T17:00:00+00:00",
           "resolution": "hourly"
         },
         "upward_radiation": {
           "label": "Upward radiation",
           "unit": "W/m²",
           "digits": 0,
-          "value": 4.5822,
-          "time": "2026-12-20T13:00:00+00:00",
+          "value": 0.4597,
+          "time": "2026-12-20T17:00:00+00:00",
           "resolution": "hourly"
         },
         "albedo": {
@@ -10293,62 +10293,6 @@
         }
       },
       "history": [
-        {
-          "time": "2026-11-20T14:00:00+00:00",
-          "resolution": "hourly",
-          "temperature": -5.117,
-          "wind_speed": 12.26,
-          "wind_direction": 100.4002,
-          "humidity": 91.2144,
-          "pressure": 938.0,
-          "precipitation": 485.6,
-          "boom_height": null,
-          "downward_radiation": 17.3056,
-          "upward_radiation": 10.9817,
-          "albedo": null
-        },
-        {
-          "time": "2026-11-20T15:00:00+00:00",
-          "resolution": "hourly",
-          "temperature": -4.95,
-          "wind_speed": 12.2,
-          "wind_direction": 99.7001,
-          "humidity": 91.1712,
-          "pressure": 938.0,
-          "precipitation": 485.6,
-          "boom_height": null,
-          "downward_radiation": 12.0246,
-          "upward_radiation": 7.6408,
-          "albedo": null
-        },
-        {
-          "time": "2026-11-20T16:00:00+00:00",
-          "resolution": "hourly",
-          "temperature": -4.917,
-          "wind_speed": 16.21,
-          "wind_direction": 107.4998,
-          "humidity": 91.5615,
-          "pressure": 937.0,
-          "precipitation": 485.6,
-          "boom_height": null,
-          "downward_radiation": 4.7159,
-          "upward_radiation": 3.1918,
-          "albedo": null
-        },
-        {
-          "time": "2026-11-20T17:00:00+00:00",
-          "resolution": "hourly",
-          "temperature": null,
-          "wind_speed": null,
-          "wind_direction": null,
-          "humidity": null,
-          "pressure": null,
-          "precipitation": 485.6,
-          "boom_height": null,
-          "downward_radiation": null,
-          "upward_radiation": null,
-          "albedo": null
-        },
         {
           "time": "2026-11-20T18:00:00+00:00",
           "resolution": "hourly",
@@ -20361,6 +20305,62 @@
         },
         {
           "time": "2026-12-20T14:00:00+00:00",
+          "resolution": "hourly",
+          "temperature": -8.6,
+          "wind_speed": 1.663,
+          "wind_direction": 40.6985,
+          "humidity": 79.9801,
+          "pressure": 938.0,
+          "precipitation": 487.2,
+          "boom_height": null,
+          "downward_radiation": 7.475,
+          "upward_radiation": 5.1872,
+          "albedo": null
+        },
+        {
+          "time": "2026-12-20T15:00:00+00:00",
+          "resolution": "hourly",
+          "temperature": -8.53,
+          "wind_speed": 2.346,
+          "wind_direction": 55.999,
+          "humidity": 82.2178,
+          "pressure": 937.0,
+          "precipitation": 487.2,
+          "boom_height": null,
+          "downward_radiation": 4.0654,
+          "upward_radiation": 3.1598,
+          "albedo": null
+        },
+        {
+          "time": "2026-12-20T16:00:00+00:00",
+          "resolution": "hourly",
+          "temperature": -8.43,
+          "wind_speed": 1.831,
+          "wind_direction": 35.4391,
+          "humidity": 86.8262,
+          "pressure": 937.0,
+          "precipitation": 487.2,
+          "boom_height": null,
+          "downward_radiation": 0.746,
+          "upward_radiation": 0.914,
+          "albedo": null
+        },
+        {
+          "time": "2026-12-20T17:00:00+00:00",
+          "resolution": "hourly",
+          "temperature": -8.03,
+          "wind_speed": 2.212,
+          "wind_direction": 50.1407,
+          "humidity": 85.4396,
+          "pressure": 938.0,
+          "precipitation": 487.2,
+          "boom_height": null,
+          "downward_radiation": 0.0,
+          "upward_radiation": 0.4597,
+          "albedo": null
+        },
+        {
+          "time": "2026-12-20T18:00:00+00:00",
           "resolution": "hourly",
           "temperature": null,
           "wind_speed": null,
